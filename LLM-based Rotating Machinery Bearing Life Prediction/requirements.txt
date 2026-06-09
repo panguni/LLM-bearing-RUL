@@ -1,0 +1,9 @@
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+numpy
+pandas
+matplotlib
+tqdm
